@@ -1,0 +1,270 @@
+═══════════════════════════════════════════════════════════════════════════════
+  MULETHI RESTAURANT - PREMIUM WEBSITE - QUICK SETUP GUIDE
+═══════════════════════════════════════════════════════════════════════════════
+
+PROJECT FILES INCLUDED:
+✓ mulethi-restaurant.jsx      - Main React component (150+ menu items)
+✓ package.json                - NPM dependencies
+✓ tailwind.config.js          - Tailwind CSS configuration
+✓ postcss.config.js           - PostCSS configuration
+✓ next.config.js              - Next.js configuration
+✓ globals.css                 - Global styles and animations
+✓ app-layout.tsx              - Next.js root layout with SEO
+✓ app-page.tsx                - Next.js home page
+✓ .gitignore                  - Git ignore file
+✓ DEPLOYMENT_GUIDE.md         - Complete deployment instructions
+✓ README.md                   - Comprehensive documentation
+
+═══════════════════════════════════════════════════════════════════════════════
+  STEP 1: LOCAL DEVELOPMENT SETUP (5 MINUTES)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Create Next.js Project:
+   $ npx create-next-app@latest mulethi-restaurant --typescript --tailwind
+
+2. Install Additional Dependencies:
+   $ cd mulethi-restaurant
+   $ npm install framer-motion lucide-react
+
+3. Copy Files:
+   - Copy mulethi-restaurant.jsx → components/MulethlRestaurant.jsx
+   - Copy globals.css → app/globals.css
+   - Copy app-layout.tsx content → app/layout.tsx
+   - Copy app-page.tsx content → app/page.tsx
+   - Copy tailwind.config.js, postcss.config.js, next.config.js to root
+
+4. Run Development Server:
+   $ npm run dev
+
+5. Open Browser:
+   http://localhost:3000
+
+═══════════════════════════════════════════════════════════════════════════════
+  STEP 2: CUSTOMIZE FOR YOUR RESTAURANT (10 MINUTES)
+═══════════════════════════════════════════════════════════════════════════════
+
+Update Phone Number:
+  Find: href="tel:+919711049282"
+  Replace with: href="tel:YOUR_PHONE"
+
+Update WhatsApp Link:
+  Find: href="https://wa.me/919711049282"
+  Replace with: href="https://wa.me/YOUR_PHONE"
+
+Update Location:
+  Find: "Shalimar Garden, Delhi"
+  Replace with: "Your Area, Your City"
+
+Update Colors (if needed):
+  Edit tailwind.config.js → colors section
+  - 'forest-green': '#295135' (Primary)
+  - 'luxury-gold': '#D4AF37' (Accent)
+  - 'terracotta': '#C96B35' (Secondary)
+
+═══════════════════════════════════════════════════════════════════════════════
+  STEP 3: PREPARE FOR DEPLOYMENT (5 MINUTES)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Create GitHub Account:
+   https://github.com (if you don't have one)
+
+2. Initialize Git:
+   $ git init
+   $ git add .
+   $ git commit -m "Initial commit: Mulethi Restaurant Website"
+
+3. Create GitHub Repository:
+   - Go to github.com/new
+   - Name it: mulethi-restaurant
+   - Create repository
+
+4. Push Code to GitHub:
+   $ git remote add origin https://github.com/YOUR_USERNAME/mulethi-restaurant.git
+   $ git branch -M main
+   $ git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════════════
+  STEP 4: DEPLOY TO VERCEL (3 MINUTES - ZERO CONFIGURATION)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Go to Vercel:
+   https://vercel.com
+
+2. Sign Up / Login with GitHub
+
+3. Click "New Project"
+
+4. Select Your Repository:
+   mulethi-restaurant
+
+5. Click "Deploy"
+
+✅ Your website is live in 3-5 minutes!
+
+Default URL: https://mulethi-restaurant.vercel.app
+
+═══════════════════════════════════════════════════════════════════════════════
+  STEP 5: ADD CUSTOM DOMAIN (OPTIONAL - 5 MINUTES)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Go to Vercel Dashboard → Your Project → Settings
+
+2. Click "Domains"
+
+3. Add Custom Domain:
+   - Enter your domain (e.g., mulethi-restaurant.com)
+   - Add DNS records as instructed
+
+4. Wait 5-48 hours for DNS propagation
+
+═══════════════════════════════════════════════════════════════════════════════
+  FEATURES INCLUDED
+═══════════════════════════════════════════════════════════════════════════════
+
+🎨 DESIGN
+  ✓ Premium UI with glass morphism effects
+  ✓ Smooth Framer Motion animations
+  ✓ Professional color palette
+  ✓ Custom typography (Playfair Display + Poppins)
+  ✓ Premium spacing and shadows
+
+📱 RESPONSIVE
+  ✓ Mobile-first design
+  ✓ Perfect on all devices (320px - 4K)
+  ✓ Touch-friendly interactions
+  ✓ Fast loading on slow networks
+
+⚡ PERFORMANCE
+  ✓ Next.js optimization
+  ✓ Automatic code splitting
+  ✓ Image optimization
+  ✓ CSS minification
+  ✓ Lazy loading
+
+🔍 SEO
+  ✓ Meta tags and descriptions
+  ✓ Open Graph tags
+  ✓ Local Business schema ready
+  ✓ Mobile-friendly
+  ✓ Fast Core Web Vitals
+
+♿ ACCESSIBILITY
+  ✓ WCAG 2.1 AA compliant
+  ✓ Semantic HTML
+  ✓ Keyboard navigation
+  ✓ Screen reader support
+
+📊 COMPLETE MENU
+  ✓ 150+ menu items
+  ✓ 23 categories
+  ✓ Expandable sections
+  ✓ Search ready
+  ✓ Veg/Non-veg indicators
+
+═══════════════════════════════════════════════════════════════════════════════
+  WHAT'S INCLUDED IN THE WEBSITE
+═══════════════════════════════════════════════════════════════════════════════
+
+SECTIONS:
+  ✓ Navigation bar (sticky, changes on scroll)
+  ✓ Hero section (full-screen, animated)
+  ✓ About section (story + statistics)
+  ✓ Featured specialties (6 items)
+  ✓ Complete digital menu (150+ items)
+  ✓ Why choose us (6 reasons)
+  ✓ Contact section (phone, WhatsApp, maps)
+  ✓ Footer (links, social, newsletter ready)
+
+INTERACTIVE ELEMENTS:
+  ✓ Floating call button
+  ✓ Floating WhatsApp button
+  ✓ Scroll-to-top button
+  ✓ Menu search (ready for implementation)
+  ✓ Menu category filter (ready)
+  ✓ Smooth expand/collapse animations
+
+MENU CATEGORIES (ALL INCLUDED):
+  • Purani Delhi Ki Chaat          • Noodles & Oriental Rice
+  • Tandoori Starters              • Italian Main
+  • Bhartiya Vyanjan               • Continental Appetizers
+  • Momos                          • Burgers & Sandwiches
+  • Sizzlers                       • Pizza
+  • Chinese Starters               • Naan
+  • Chinese Main                   • Paratha
+  • Kulcha                         • Salads
+  • Raita                          • Desserts
+  • Ice Creams                     • Indian Sweets
+  • Hot Beverages                  • Cold Beverages
+  • Soups
+
+═══════════════════════════════════════════════════════════════════════════════
+  FUTURE ENHANCEMENTS (EASY TO ADD)
+═══════════════════════════════════════════════════════════════════════════════
+
+Ready for these features:
+  □ Online ordering system
+  □ Table reservation
+  □ Customer reviews
+  □ Photo gallery
+  □ Loyalty program
+  □ Email notifications
+  □ Admin dashboard
+  □ Multi-language support
+  □ Payment gateway
+
+═══════════════════════════════════════════════════════════════════════════════
+  CONTACT & SUPPORT
+═══════════════════════════════════════════════════════════════════════════════
+
+Phone:     +91 9711049282
+WhatsApp:  https://wa.me/919711049282
+Location:  Shalimar Garden, Delhi
+Maps:      https://maps.app.goo.gl/MrXdfDDRoQjEGynu7
+
+═══════════════════════════════════════════════════════════════════════════════
+  NEED HELP?
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Read DEPLOYMENT_GUIDE.md for detailed instructions
+2. Read README.md for complete documentation
+3. Check Next.js docs: https://nextjs.org/docs
+4. Check Vercel docs: https://vercel.com/docs
+
+═══════════════════════════════════════════════════════════════════════════════
+  TOTAL TIME TO DEPLOYMENT: ~30 MINUTES
+═══════════════════════════════════════════════════════════════════════════════
+
+  Setup:       5 minutes
+  Customize:   10 minutes
+  Git Push:    5 minutes
+  Vercel:      3 minutes
+  Custom Domain: 5 minutes (optional)
+  ────────────────────
+  TOTAL:       ~30 minutes
+
+  Your premium restaurant website is ready! 🎉
+
+═══════════════════════════════════════════════════════════════════════════════
+  PRODUCTION-READY CHECKLIST
+═══════════════════════════════════════════════════════════════════════════════
+
+Before going live:
+  ☑ Update phone number
+  ☑ Update WhatsApp link
+  ☑ Update location
+  ☑ Verify all menu items and prices
+  ☑ Test all links work
+  ☑ Test on mobile, tablet, desktop
+  ☑ Add custom domain (if applicable)
+  ☑ Set up Google Analytics (optional)
+  ☑ Test contact form (if added)
+  ☑ Check page load speed
+  ☑ Verify SEO meta tags
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Ready to launch? Let's go! 🚀
+
+Questions? Check the documentation files included.
+
+Happy launching! 🍛
